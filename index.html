@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>三国杀OL 武将与卡牌图鉴</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="三国杀OL 图鉴首页">
+          <span class="brand-mark">杀</span>
+          <span>三国杀OL 图鉴</span>
+        </a>
+        <div class="nav-links" aria-label="页面导航">
+          <a href="#generals">武将</a>
+          <a href="#favorites">收藏</a>
+          <a href="#cards">卡牌</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-art" aria-hidden="true">
+          <div class="seal">OL</div>
+          <div class="blade blade-one"></div>
+          <div class="blade blade-two"></div>
+          <div class="banner-card banner-wei">魏</div>
+          <div class="banner-card banner-shu">蜀</div>
+          <div class="banner-card banner-wu">吴</div>
+          <div class="banner-card banner-qun">群</div>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">武将资料 · 收藏夹 · 卡牌展示</p>
+          <h1 id="hero-title">三国杀OL 游戏资料页</h1>
+          <p>
+            浏览常见武将的势力、体力与技能，收藏你喜欢的角色，并按类型查看基础牌、锦囊牌和装备牌。
+          </p>
+        </div>
+      </section>
+
+      <section class="stats-band" aria-label="图鉴统计">
+        <div>
+          <strong id="generalCount">0</strong>
+          <span>名武将</span>
+        </div>
+        <div>
+          <strong id="favoriteCount">0</strong>
+          <span>已收藏</span>
+        </div>
+        <div>
+          <strong id="cardCount">0</strong>
+          <span>张卡牌</span>
+        </div>
+      </section>
+
+      <section id="generals" class="section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Generals</p>
+            <h2>查看武将信息</h2>
+          </div>
+          <label class="search-box">
+            <span>搜索</span>
+            <input id="generalSearch" type="search" placeholder="输入武将、技能或势力" />
+          </label>
+        </div>
+
+        <div class="filters" aria-label="势力筛选">
+          <button class="filter active" data-faction="全部">全部</button>
+          <button class="filter" data-faction="魏">魏</button>
+          <button class="filter" data-faction="蜀">蜀</button>
+          <button class="filter" data-faction="吴">吴</button>
+          <button class="filter" data-faction="群">群</button>
+          <button class="filter" data-faction="神">神</button>
+        </div>
+
+        <div id="generalGrid" class="general-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="favorites" class="section section-soft">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Favorites</p>
+            <h2>我的收藏武将</h2>
+          </div>
+          <button id="clearFavorites" class="ghost-button" type="button">清空收藏</button>
+        </div>
+        <div id="favoriteGrid" class="favorite-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="cards" class="section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Cards</p>
+            <h2>三国杀OL 卡牌展示</h2>
+          </div>
+          <label class="search-box">
+            <span>卡牌</span>
+            <input id="cardSearch" type="search" placeholder="搜索卡牌名称或效果" />
+          </label>
+        </div>
+
+        <div class="tabs" aria-label="卡牌分类">
+          <button class="tab active" data-card-type="全部">全部</button>
+          <button class="tab" data-card-type="基础牌">基础牌</button>
+          <button class="tab" data-card-type="锦囊牌">锦囊牌</button>
+          <button class="tab" data-card-type="装备牌">装备牌</button>
+        </div>
+
+        <div id="cardGrid" class="card-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>本页为学习与展示用途的静态页面，部分武将图片来自三国杀OL BWiki公开页面，部署公开访问前请确认素材授权。</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
